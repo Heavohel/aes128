@@ -1,0 +1,22 @@
+# Simulation outputs
+*.vcd
+*.vvp
+*.fst
+*.out
+sim_build/
+work/
+obj_dir/
+
+# OpenLane run outputs
+openlane/runs/
+runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor / OS
+.vscode/
+*.swp
+.DS_Store
