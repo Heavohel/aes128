@@ -8,16 +8,16 @@ golden model and taken through the open-source LibreLane/OpenLane flow
 
 ```mermaid
 flowchart LR
-    PT[plaintext] --> XOR0((XOR))
-    KEY[key] --> XOR0
-    KEY --> KR[(round key reg)]
-    XOR0 --> ST[(state reg)]
-    KR --> KE[keyexp]
-    KE --> RD
-    ST --> RD[round]
+    PT["plaintext"] --> X0["XOR (round 0)"]
+    KEY["key"] --> X0
+    KEY --> KR["round key register"]
+    X0 --> ST["state register"]
+    KR --> KE["keyexp"]
     KE --> KR
+    KE --> RD["round"]
+    ST --> RD
     RD --> ST
-    ST --> CT[ciphertext]
+    ST --> CT["ciphertext"]
 ```
 
 One `round` and one `keyexp` are reused for 10 clock cycles per block.
