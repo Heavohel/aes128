@@ -38,3 +38,6 @@ Throughput: 128 bits per 10 cycles. Slow-corner critical path is about
 
 ## Layout
 ![Layout](screenshots/layout.png)
+
+## Layout
+![Layout](screenshots/layout.png)
