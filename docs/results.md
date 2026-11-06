@@ -32,3 +32,6 @@ Throughput: 128 bits per 10 cycles. Slow-corner critical path is about
 - Timing met in all corners at 20 ns; no setup/hold violations.
 - Max slew/cap violations remain; not yet optimized.
 - Power is an estimate with default switching activity.
+
+## Layout
+![Layout](screenshots/layout.png)
