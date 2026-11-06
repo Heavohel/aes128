@@ -1,0 +1,14 @@
+{
+  "DESIGN_NAME": "aes_top",
+  "VERILOG_FILES": [
+    "dir::../rtl/sbox.v",
+    "dir::../rtl/mixcol.v",
+    "dir::../rtl/keyexp.v",
+    "dir::../rtl/round.v",
+    "dir::../rtl/aes_top.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_CORE_UTIL": 35,
+  "PL_TARGET_DENSITY_PCT": 45
+}
